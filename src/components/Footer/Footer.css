@@ -1,0 +1,36 @@
+.Footer {
+    width: 2020px;
+    height: 150px;
+    background-color: black;
+    padding: 50px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+
+.built {
+    width: 1400px;
+    display: flex;
+    gap: 100px;
+}
+
+.socials {
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+.children {
+    margin-left: 200px;
+    font-size: 18px;
+}
+
+.terms {
+    display: flex;
+    gap: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+
+
+

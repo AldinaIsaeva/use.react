@@ -1,0 +1,86 @@
+.welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1200px;
+    height: 300px;
+    margin: 0 auto;
+}
+
+.width {
+    width: 1280px;
+    margin: 0 auto;
+    height: 1px;
+    border: 2px solid white;
+}
+
+.anyone h1 {
+    text-align: center;
+}
+
+.anyone p {
+    text-align: center;
+}
+
+.span {
+    color: orange;
+}
+
+.anyone button {
+    width: 100px;
+    height: 30px;
+}
+
+.free {
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    margin-left: 220px;
+    font-size: 12px;
+}
+
+.free:hover {
+    background-color: darkgreen;
+    transform: scale(1.05);
+}
+
+.premium {
+    background-color: rgb(208, 208, 10);
+    color: white;
+    border-radius: 10px;
+    border: none;
+    margin-left: 10px;
+    font-size: 12px;
+}
+
+.premium:hover {
+    background-color: rgb(201, 201, 7);
+    transform: scale(1.05);
+}
+
+.total {
+    width: 300px;
+    margin: 0 auto;
+}
+
+.aruu {
+    width: 240px;
+    height: 40px;
+    border-radius: 6px;
+    padding-left: 20px;
+}
+
+.ingredient {
+    width: 600px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+}
+
+.late {
+    width: 200px;
+    margin: 0 auto;
+    margin-top: 100px;
+}
